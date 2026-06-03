@@ -1,0 +1,4 @@
+config/api_keys.json
+.env
+venv/
+__pycache__/
