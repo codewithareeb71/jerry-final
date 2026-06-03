@@ -1,81 +1,132 @@
-# 🤖 Jerry (39)
-### The Ultimate Cross-Platform Personal AI Assistant — By FatihMakes
+# 🤖 Jerry AI Assistant
 
-> 📺 **[Watch the full setup video on YouTube](https://youtu.be/ej1f5OE3SNQ?si=lCxDhJix9ungq1Ry)**
+A powerful AI Voice Assistant for Windows, built with Python. Jerry AI supports voice interaction, automation, web browsing, file management, and AI-powered conversations in a modern desktop environment.
 
-A real-time voice AI that can hear, see, understand, and control your computer — on any OS. Supporting Windows, macOS, and Linux. Local execution. Zero subscriptions. Engineered for total autonomy.
+## ✨ Features
 
----
-
-## ✨ Overview
-
-Jerry represents the pinnacle of this assistant series, evolving into a more flexible and robust system. It bridges the gap between the operating system and human intent. Through natural dialogue, Jerry analyzes your screen, processes uploaded documents, and executes complex workflows with a brand-new, adaptive interface.
-
-It's not just an assistant — it's an extension of your digital life.
-
----
-
-## 🚀 Capabilities
-
-### Core Features
-| Feature | Description |
-|---|---|
-| 🎙️ Real-time Voice | Ultra-low latency conversation in any language |
-| 🖥️ System Control | Launch apps, manage files, execute terminal commands |
-| 🧩 Autonomous Tasks | High-level planning for complex, multi-step goals |
-| 👁️ Visual Awareness | Real-time screen processing and webcam vision |
-| 🧠 Persistent Memory | Deeply remembers your projects, preferences, and personal context |
-| ⌨️ Hybrid Input | Seamlessly switch between keyboard typing and voice commands |
-
----
-
-## 🆕 What's New in XXXIX
-
-- 📂 **Advanced File Handling** — New support for direct file uploads. Drop PDFs, source code, or images into the assistant to have them analyzed, summarized, or edited instantly.
-- 🎨 **Adaptive & Flexible UI** — A complete overhaul of the interface. The new UI is fully resizable and responsive, featuring transparency controls and customizable layouts to fit your workspace perfectly.
-- 🐧🍎 **Refined Cross-Platform Stability** — Major fixes for macOS and Linux compatibility. Core system actions are now more consistent across all three major operating systems.
-- ⚡ **Optimized Core Engine** — Significant performance boost in tool-calling logic and response generation, resulting in a 40% faster interaction speed.
-
----
-
-## ⚡ Quick Start
-
-```bash
-git clone <repository-url>
-cd <repository-folder>
-pip install -r requirements.txt
-playwright install
-python main.py
-```
-
-> ⚠️ **Installation Note:** To keep the repository lightweight, some OS-specific dependencies are not bundled in `requirements.txt`. If you run into a `ModuleNotFoundError`, simply install the missing package via `pip install <module_name>` for your specific system.
+* 🎤 Real-Time Voice Assistant
+* 🧠 AI-Powered Conversations
+* 🌐 Smart Web Search
+* 📂 File & Folder Management
+* 🔊 Text-to-Speech Responses
+* 🎵 Media Controls
+* ⚡ Fast and Lightweight
+* 🖥️ Windows Desktop Support
+* 🔄 Automatic Reconnection System
+* 🎨 Modern User Interface
 
 ---
 
 ## 📋 Requirements
 
-| Requirement | Details |
-|---|---|
-| **OS** | Windows 10/11, macOS, or Linux |
-| **Python** | 3.11 or 3.12 |
-| **Microphone** | Required for voice interaction |
-| **API Key** | Free Gemini API key |
+* Python 3.12+ (Recommended)
+* Windows 10 / Windows 11
+* Microphone Access
+* Internet Connection
 
 ---
 
-## ⚠️ License
+## 🚀 Installation
 
-Personal and non-commercial use only.
-Licensed under **[Creative Commons BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)**.
+### Clone Repository
+
+```bash
+git clone https://github.com/codewithareeb71/jerryAi.git
+cd jerryAi
+```
+
+### Create Virtual Environment
+
+```bash
+python -m venv venv
+```
+
+### Activate Virtual Environment
+
+**Windows (PowerShell)**
+
+```powershell
+.\venv\Scripts\Activate.ps1
+```
+
+**Windows (CMD)**
+
+```cmd
+venv\Scripts\activate.bat
+```
+
+### Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### Install Playwright
+
+```bash
+playwright install
+```
+
+### Run Jerry AI
+
+```bash
+python main.py
+```
 
 ---
 
-## 👤 Connect with the Creator
+## 📁 Project Structure
 
-Engineered by a developer building a real-world Jerry-style assistant.
-⭐ **Star the repository to support the journey forward.**
+```text
+jerryAi/
+│
+├── actions/
+├── assets/
+├── config/
+├── models/
+├── utils/
+├── main.py
+├── requirements.txt
+└── README.md
+```
 
-| Platform | Link |
-|---|---|
-| YouTube | [@FatihMakes](https://www.youtube.com/@FatihMakes) |
-| Instagram | [@fatihmakes](https://www.instagram.com/fatihmakes) |
+---
+
+## 🛠️ Technologies Used
+
+* Python
+* Google Gemini AI
+* Playwright
+* PyAudio
+* Speech Recognition
+* Text-to-Speech
+* AsyncIO
+* Custom Automation Modules
+
+---
+
+## 🤝 Contributing
+
+Contributions, issues, and feature requests are welcome.
+
+1. Fork the repository
+2. Create your feature branch
+3. Commit your changes
+4. Push to the branch
+5. Open a Pull Request
+
+---
+
+## 📜 License
+
+This project is licensed under the MIT License.
+
+---
+
+## 👨‍💻 Developer
+
+**Areeb Khan**
+
+GitHub: https://github.com/codewithareeb71
+
+If you like this project, don't forget to ⭐ the repository.
